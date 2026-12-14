@@ -1,0 +1,20 @@
+{
+  "name": "lastuuid",
+  "package": "lastuuid",
+  "version": "1.0.0",
+  "title": "مكتبة lastuuid للغة APL",
+  "description": "مكتبة lastuuid للغة APL. كلمات عربية للغة APL تلف حزمة lastuuid.",
+  "entry": "lastuuid_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "lastuuid"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "lastuuid"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-lastuuid"
+}
